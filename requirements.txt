@@ -1,0 +1,2 @@
+Flask>=2.0
+# Optionally pin to a specific version e.g. Flask==2.2.5
